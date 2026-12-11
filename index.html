@@ -1,0 +1,1262 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rodinox Inox 304</title>
+<meta name="description" content="Rodinox: fabricante de peças em aço inox 304 em Ascurra-SC. Churrasqueiras, corrimãos, guarda-corpos, bancadas e acessórios para banheiro. Peça seu orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#0c0d0f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rodinox · Peças em inox que transformam ambientes">
+<meta property="og:description" content="Churrasqueiras, corrimãos, guarda-corpos e bancadas em aço inox 304. Fabricação própria em Ascurra-SC.">
+<meta property="og:image" content="img/og-rodinox.jpg">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Rodinox Ind. e Com. Ltda","description":"Fabricante de peças em aço inox 304: churrasqueiras, corrimãos, guarda-corpos, bancadas e acessórios para banheiro.","telephone":"+55 47 98825-4572","email":"vendas@rodinox.com.br","url":"https://www.rodinox.com.br","image":"https://www.rodinox.com.br/img/og-rodinox.jpg","address":{"@type":"PostalAddress","streetAddress":"BR-470, KM 90, 2240 - Estação","addressLocality":"Ascurra","addressRegion":"SC","postalCode":"89138-000","addressCountry":"BR"},"sameAs":["https://www.instagram.com/rodinox/"]}
+</script>
+<style>
+/* Layout: chão de fábrica escuro + chapas de aço escovado. Seções alternam grafite e uma chapa clara de inox; vermelho Rodinox só onde há ação. Design de tema único (escuro) por escolha. */
+:root{
+  --ink:#0c0d0f;        /* grafite de fundo */
+  --plate:#16181b;      /* chapa escura */
+  --line:#2a2e33;       /* frisos */
+  --fg:#eceeef;         /* texto */
+  --muted:#8e959d;      /* texto secundário */
+  --steel:#c9ced3;      /* inox claro */
+  --steel-ink:#1b1e22;  /* texto sobre inox claro */
+  --red:#b0161c;        /* vermelho Rodinox */
+  --red-hi:#d42a2f;
+  --f-display:"Archivo",ui-sans-serif,system-ui,sans-serif;
+  --f-serif:"Instrument Serif",ui-serif,Georgia,serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --gutter:clamp(16px,4vw,56px);
+  --max:1360px;
+  --ease:cubic-bezier(.2,.7,.1,1);
+  --brushed:linear-gradient(105deg,rgba(255,255,255,.0) 0%,rgba(255,255,255,.35) 38%,rgba(255,255,255,0) 52%,rgba(255,255,255,.18) 74%,rgba(255,255,255,0) 100%),
+    repeating-linear-gradient(0deg,rgba(0,0,0,.05) 0 1px,rgba(255,255,255,.05) 1px 2px,rgba(0,0,0,.02) 2px 4px),
+    linear-gradient(180deg,#d7dbdf,#b6bcc2 60%,#c8cdd2);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{background:var(--ink);-webkit-text-size-adjust:100%;overflow-x:clip}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--ink);color:var(--fg);font-family:var(--f-display);font-size:17px;line-height:1.6;font-variation-settings:"wdth" 100;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--red-hi);outline-offset:3px}
+::selection{background:var(--red);color:#fff}
+
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor;opacity:.6}
+.h2{font-size:clamp(36px,6vw,88px);line-height:.95;font-weight:800;font-variation-settings:"wdth" 118;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.h2 em,.h1 em{font-family:var(--f-serif);font-style:italic;font-weight:400;letter-spacing:0;font-variation-settings:normal}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--muted);max-width:52ch;margin:0}
+
+/* brushed steel surface */
+.brushed{background:var(--brushed)}
+
+/* buttons */
+.btn{--bg:var(--red);display:inline-flex;align-items:center;gap:12px;padding:16px 26px;border-radius:999px;background:var(--bg);color:#fff;text-decoration:none;font-weight:600;font-size:15px;letter-spacing:.01em;border:0;cursor:pointer;position:relative;overflow:hidden;transition:background .3s var(--ease)}
+.btn:hover{--bg:var(--red-hi)}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s var(--ease)}
+.btn:hover::after{transform:translateX(120%)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.25)}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+
+/* ---------- preloader ---------- */
+.pre{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--ink);animation:preOut .9s var(--ease) 1.9s forwards}
+.pre__logo{width:min(520px,72vw);position:relative;-webkit-mask:url(img/logo-cromado.png) center/contain no-repeat;mask:url(img/logo-cromado.png) center/contain no-repeat}
+.pre__logo img{width:100%;opacity:0;animation:preIn .8s var(--ease) .1s forwards}
+.pre__logo::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.95) 50%,transparent 65%);transform:translateX(-110%);animation:shine 1.3s var(--ease) .55s forwards}
+.pre__bar{position:absolute;bottom:14vh;left:50%;width:min(240px,50vw);height:1px;background:var(--line);transform:translateX(-50%);overflow:hidden}
+.pre__bar::after{content:"";position:absolute;inset:0;background:var(--steel);transform:scaleX(0);transform-origin:left;animation:bar 1.7s var(--ease) forwards}
+.pre__tag{position:absolute;bottom:calc(14vh + 18px);left:50%;transform:translateX(-50%);font-family:var(--f-mono);font-size:11px;letter-spacing:.2em;color:var(--muted);white-space:nowrap}
+@keyframes preIn{to{opacity:1}}
+@keyframes shine{to{transform:translateX(110%)}}
+@keyframes bar{to{transform:scaleX(1)}}
+@keyframes preOut{to{transform:translateY(-100%);visibility:hidden}}
+
+/* ---------- nav ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:background .4s,backdrop-filter .4s,transform .5s var(--ease)}
+.nav.is-solid{background:rgba(12,13,15,.72);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid rgba(255,255,255,.06)}
+.nav.is-hidden{transform:translateY(-100%)}
+.nav__in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px}
+.nav__logo img{height:34px;width:auto;filter:drop-shadow(0 1px 8px rgba(12,13,15,.6))}
+.nav__links{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+.nav__links a{text-decoration:none;font-size:14.5px;font-weight:500;color:#e6e9eb;text-shadow:0 1px 10px rgba(12,13,15,.7);transition:color .2s;position:relative}
+.nav__links a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--fg);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+.nav__links a:hover{color:var(--fg)}
+.nav__links a:hover::after{transform:scaleX(1);transform-origin:left}
+.nav .btn{padding:11px 18px;font-size:14px}
+.nav__menu{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;position:relative}
+.nav__menu span{position:absolute;left:10px;right:10px;height:1.5px;background:var(--fg);transition:transform .4s var(--ease)}
+.nav__menu span:first-child{top:17px}.nav__menu span:last-child{top:26px}
+.nav.is-open .nav__menu span:first-child{transform:translateY(4.5px) rotate(45deg)}
+.nav.is-open .nav__menu span:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+@media (max-width:900px){
+  .nav__links,.nav__cta{display:none}
+  .nav__menu{display:block}
+  .nav__logo img{height:28px}
+}
+.drawer{position:fixed;inset:0;z-index:49;background:var(--ink);display:flex;flex-direction:column;justify-content:center;padding-inline:var(--gutter);gap:8px;clip-path:inset(0 0 100% 0);transition:clip-path .7s var(--ease);visibility:hidden}
+.drawer.is-open{clip-path:inset(0 0 0 0);visibility:visible}
+.drawer a{font-size:clamp(34px,9vw,56px);font-weight:800;font-variation-settings:"wdth" 118;text-decoration:none;line-height:1.15}
+.drawer .btn{align-self:flex-start;margin-top:24px;font-size:16px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:max(640px,92svh);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero__media{position:absolute;inset:0;z-index:-2}
+.hero__media img{width:100%;height:100%;object-fit:cover;object-position:85% 50%;transform-origin:70% 50%}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(180deg,rgba(12,13,15,.82) 0%,rgba(12,13,15,.45) 12%,rgba(12,13,15,0) 26%),
+  linear-gradient(0deg,var(--ink) 0%,rgba(12,13,15,.6) 9%,rgba(12,13,15,0) 26%),
+  linear-gradient(90deg,rgba(12,13,15,.86) 0%,rgba(12,13,15,.74) 26%,rgba(12,13,15,.4) 44%,rgba(12,13,15,.08) 60%,rgba(12,13,15,0) 72%)}
+.hero .h1,.hero__sub,.hero .eyebrow{text-shadow:0 2px 24px rgba(12,13,15,.45)}
+.hero .eyebrow{color:#d6dadd}
+.hero__glow{position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(600px circle at var(--mx,70%) var(--my,40%),rgba(255,255,255,.08),transparent 60%);mix-blend-mode:screen}
+.hero__in{width:100%;padding-block:140px 56px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:end}
+.h1{font-size:clamp(44px,5.8vw,92px);line-height:.9;font-weight:850;font-variation-settings:"wdth" 120;letter-spacing:-.03em;margin:22px 0 28px;text-wrap:balance}
+.h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.h1 .ln>span{display:inline-block}
+.h1 em{color:var(--steel)}
+.hero__sub{max-width:46ch;color:#b9bfc5;font-size:clamp(17px,1.45vw,20px);margin:0 0 34px}
+.hero__ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero__aside{display:flex;flex-direction:column;align-items:flex-end;gap:22px}
+.scrollcue{font-family:var(--f-mono);font-size:11px;letter-spacing:.2em;color:var(--muted);display:flex;align-items:center;gap:12px;writing-mode:vertical-rl}
+.scrollcue::after{content:"";width:1px;height:56px;background:linear-gradient(var(--muted),transparent);animation:cue 2.2s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:scaleY(.3);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}}
+
+/* nameplate: plaqueta estampada como a de um equipamento */
+.plate{--px:50%;--py:50%;position:relative;width:min(330px,100%);padding:20px 22px 18px;border-radius:6px;color:var(--steel-ink);box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 -1px 0 rgba(0,0,0,.25) inset,0 30px 60px -20px rgba(0,0,0,.8);font-family:var(--f-mono);font-size:11.5px;line-height:1.5;overflow:hidden}
+.plate::before{content:"";position:absolute;inset:0;background:radial-gradient(220px circle at var(--px) var(--py),rgba(255,255,255,.75),transparent 60%);mix-blend-mode:overlay;pointer-events:none}
+.plate .rv{position:absolute;width:7px;height:7px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#8c939a 60%,#5d636a)}
+.plate .rv:nth-child(1){top:8px;left:8px}.plate .rv:nth-child(2){top:8px;right:8px}.plate .rv:nth-child(3){bottom:8px;left:8px}.plate .rv:nth-child(4){bottom:8px;right:8px}
+.plate__brand{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(0,0,0,.25);padding-bottom:10px;margin-bottom:10px}
+.plate__brand img{height:22px;width:auto}
+.plate__brand span{font-size:10px;letter-spacing:.14em}
+.plate dl{display:grid;grid-template-columns:auto 1fr;gap:3px 16px;margin:0}
+.plate dt{opacity:.6;letter-spacing:.08em}
+.plate dd{margin:0;font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+
+@media (max-width:900px){
+  .hero{align-items:flex-end;min-height:max(600px,88svh)}
+  .hero::before{background:linear-gradient(180deg,rgba(12,13,15,.5) 0%,rgba(12,13,15,0) 16%),linear-gradient(0deg,var(--ink) 4%,rgba(12,13,15,.78) 40%,rgba(12,13,15,.2) 72%,rgba(12,13,15,.1) 100%)}
+  .hero__media img{object-position:72% 50%}
+  .hero__in{grid-template-columns:1fr;padding-block:120px 40px}
+  .hero__aside{align-items:stretch}
+  .scrollcue{display:none}
+  .plate{width:100%}
+}
+
+/* ---------- marquee ---------- */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding-block:22px;background:var(--plate)}
+.marquee__track{display:flex;width:max-content;gap:48px;will-change:transform}
+.marquee__item{display:flex;align-items:center;gap:48px;font-size:clamp(22px,3vw,40px);font-weight:700;font-variation-settings:"wdth" 125;text-transform:uppercase;letter-spacing:-.01em;white-space:nowrap;color:#d6dadd}
+.marquee__item i{font-style:normal;width:12px;height:12px;background:var(--red);transform:rotate(45deg);display:inline-block}
+.marquee__item .o{color:transparent;-webkit-text-stroke:1px #7b838b}
+
+/* ---------- manifesto ---------- */
+.manifesto{padding-block:clamp(96px,14vw,200px)}
+.manifesto__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:40px}
+.manifesto__text{font-size:clamp(28px,4.2vw,62px);line-height:1.08;font-weight:600;font-variation-settings:"wdth" 108;letter-spacing:-.02em;margin:0;text-wrap:pretty}
+.manifesto__text em{font-family:var(--f-serif);font-weight:400;font-style:italic;letter-spacing:0;font-variation-settings:normal}
+.manifesto__text .w{transition:color .2s}
+.manifesto__text strong{font-weight:inherit;color:var(--red-hi)}
+@media (max-width:800px){.manifesto__grid{grid-template-columns:1fr}}
+
+/* ---------- produtos (scroll horizontal) ---------- */
+.lines{position:relative;background:var(--ink)}
+.lines__head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;padding-block:0 48px}
+.lines__pin{overflow:hidden}
+.lines__track{display:flex;gap:clamp(16px,2vw,28px);padding-inline:var(--gutter);padding-bottom:24px}
+.lines__track::after{content:"";flex:0 0 calc(var(--gutter) - clamp(16px,2vw,28px) + 1px)}
+@media (max-width:899px){.lines__track::after{display:none}}
+.card{position:relative;flex:none;width:clamp(300px,34vw,520px);display:flex;flex-direction:column;gap:20px;text-decoration:none}
+.card__img{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:4px;background:var(--plate);max-width:100%}
+.card__img img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.2s var(--ease),filter .6s}
+.card:hover .card__img img{transform:scale(1.1)}
+.card__img::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,13,15,.75),transparent 45%)}
+.card__num{position:absolute;left:20px;bottom:16px;z-index:1;font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;color:#d6dadd}
+.card__go{position:absolute;right:16px;bottom:14px;z-index:1;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.1);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.2);transition:background .3s,transform .5s var(--ease)}
+.card:hover .card__go{background:var(--red);transform:rotate(-45deg);border-color:var(--red)}
+.card__go svg{width:18px;height:18px}
+.card h3{margin:0;font-size:clamp(26px,2.6vw,38px);line-height:1;font-weight:800;font-variation-settings:"wdth" 115;letter-spacing:-.02em}
+.card p{margin:0;color:var(--muted);font-size:16px;max-width:42ch}
+.card__tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.card__tags li{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:#b9bfc5}
+.card--steel .card__img{background:var(--brushed);display:flex;align-items:center;justify-content:center;padding:32px}
+.card--steel .card__img::after{display:none}
+.card--steel .card__num{color:var(--steel-ink)}
+.lines__progress{margin-inline:var(--gutter);height:1px;background:var(--line);position:relative;margin-top:28px}
+.lines__progress span{position:absolute;inset:0;background:var(--fg);transform:scaleX(0);transform-origin:left}
+@media (min-width:900px){
+  .card{width:clamp(320px,30vw,480px)}
+  .card__img{aspect-ratio:auto;height:min(58vh,560px)}
+}
+@media (max-width:899px){
+  .lines__track{flex-direction:column;gap:56px}
+  .card{width:100%}
+  .card__img{aspect-ratio:4/4.4}
+  .lines__progress{display:none}
+}
+
+/* ---------- lojista (showroom claro) ---------- */
+.shop{background:#eceef0;color:var(--steel-ink);padding-block:clamp(96px,12vw,170px)}
+.shop .eyebrow{color:#4a5158}
+.shop .lead{color:#3e454c}
+.shop__head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:56px}
+.shop__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.4vw,20px)}
+.pc{background:#fff;border-radius:6px;overflow:hidden;display:flex;flex-direction:column;min-width:0;box-shadow:0 1px 0 rgba(27,30,34,.06),0 18px 30px -24px rgba(27,30,34,.35);transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.pc:hover{transform:translateY(-4px);box-shadow:0 1px 0 rgba(27,30,34,.06),0 30px 40px -26px rgba(27,30,34,.45)}
+.pc__img{position:relative;aspect-ratio:1;background:#fff;overflow:hidden;max-width:100%}
+.pc__img img{width:100%;height:100%;object-fit:contain;transition:opacity .28s ease,transform .8s var(--ease)}
+.pc__img img.is-swap{opacity:0;transform:scale(.97)}
+.pc:hover .pc__img img{transform:scale(1.03)}
+.pc__body{padding:18px 20px 20px;border-top:1px solid #e6e8ea;display:grid;gap:6px;flex:1;align-content:start}
+.pc h3{margin:0;font-size:19px;line-height:1.15;font-weight:700;font-variation-settings:"wdth" 108;letter-spacing:-.01em}
+.pc__spec{margin:0;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#6a7178}
+.pc__fin{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;flex-wrap:wrap}
+.pc__sw{display:flex;gap:7px;flex-wrap:wrap}
+.pc__fname{font-size:13px;color:#4a5158;white-space:nowrap}
+.sw{width:22px;height:22px;border-radius:50%;border:0;padding:0;cursor:pointer;position:relative;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18);transition:transform .25s var(--ease)}
+.sw:hover{transform:scale(1.15)}
+.sw[aria-pressed="true"]{outline:2px solid var(--steel-ink);outline-offset:2px}
+.sw-pol{background:linear-gradient(135deg,#f6f7f8 0%,#aeb4ba 45%,#fdfdfd 55%,#9aa1a8 100%)}
+.sw-esc{background:repeating-linear-gradient(0deg,#c3c8cd 0 1px,#b1b7bd 1px 2px)}
+.sw-db{background:linear-gradient(135deg,#f6e27a 0%,#b8922a 45%,#fbeaa0 55%,#9c7a1f 100%)}
+.sw-df{background:#b39463}
+.sw-pr{background:#232427}
+.sw-br{background:#f3f4f5}
+.pc--cta{background:var(--ink);color:var(--fg);padding:clamp(18px,2vw,28px);justify-content:center;gap:14px}
+.pc--cta h3{font-size:clamp(24px,2.2vw,30px);font-weight:800;font-variation-settings:"wdth" 115;line-height:1.05}
+.pc--cta p{margin:0;color:#b9bfc5;font-size:15px}
+.pc--cta .btn{align-self:stretch;justify-content:center;margin-top:8px;font-size:14px;padding:14px 16px;white-space:nowrap}
+@media (max-width:1100px){.shop__grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:820px){.shop__grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pc--cta{grid-column:1/-1}.pc--cta .btn{align-self:flex-start}.pc__body{padding:14px 14px 16px}.pc h3{font-size:16px}.pc__fname{display:none}}
+@media (max-width:420px){.sw{width:20px;height:20px}}
+
+/* ---------- detalhe ---------- */
+.detail{padding-block:clamp(110px,14vw,200px);position:relative;overflow:hidden}
+.detail__grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,1.6vw,24px);align-items:start}
+.detail__copy{grid-column:1/6;position:sticky;top:120px;display:flex;flex-direction:column;gap:28px}
+.detail__a{grid-column:7/13;aspect-ratio:5/4}
+.detail__b{grid-column:6/10;aspect-ratio:2/3;margin-top:-8vw}
+.detail__c{grid-column:10/13;aspect-ratio:2/3;margin-top:6vw}
+.ph{position:relative;overflow:hidden;border-radius:4px;background:var(--plate);max-width:100%}
+.ph img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover}
+.ph figcaption{position:absolute;left:14px;bottom:12px;font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#e6e9eb;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.detail__big{position:absolute;right:-2vw;bottom:-3vw;font-size:clamp(120px,22vw,360px);font-weight:900;font-variation-settings:"wdth" 125;line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.07);pointer-events:none;letter-spacing:-.04em;white-space:nowrap}
+@media (max-width:900px){
+  .detail__copy{grid-column:1/-1;position:static;margin-bottom:24px}
+  .detail__a{grid-column:1/-1}
+  .detail__b{grid-column:1/7;margin-top:0}
+  .detail__c{grid-column:7/13;margin-top:12vw}
+}
+
+/* ---------- inox 304 (chapa clara) ---------- */
+.steel{color:var(--steel-ink);padding-block:clamp(96px,12vw,170px);position:relative;overflow:hidden}
+.steel .eyebrow{color:#4a5158}
+.steel .lead{color:#3e454c}
+.steel__top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:end;margin-bottom:64px}
+.steel__chem{display:flex;gap:16px;flex-wrap:wrap;justify-content:flex-end}
+.el{width:128px;aspect-ratio:1;border:1.5px solid var(--steel-ink);border-radius:4px;padding:12px;display:flex;flex-direction:column;justify-content:space-between;font-family:var(--f-mono);font-size:11px;background:rgba(255,255,255,.18);max-width:100%}
+.el b{font-family:var(--f-display);font-size:46px;line-height:1;font-weight:800;font-variation-settings:"wdth" 110}
+.el .row{display:flex;justify-content:space-between}
+.el .pc{font-size:15px;font-weight:500}
+.cmp{overflow-x:auto;border-top:1.5px solid var(--steel-ink)}
+.cmp table{width:100%;border-collapse:collapse;min-width:760px;font-size:16px}
+.cmp th,.cmp td{text-align:left;padding:20px 24px;border-bottom:1px solid rgba(27,30,34,.25);vertical-align:top}
+.cmp th:first-child{padding-left:0}
+.cmp td{white-space:nowrap}
+.cmp td,.cmp thead th:not(:first-child){width:25%}
+.cmp thead th{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:#4a5158}
+.cmp tbody th{font-weight:600;width:25%}
+.cmp td:nth-child(2){font-weight:600}
+.cmp .hl{background:rgba(255,255,255,.28)}
+.cmp thead .hl{color:var(--red);font-weight:600}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:10px;vertical-align:1px}
+.dot.g{background:#1f7a4a}.dot.y{background:#b07a12}.dot.r{background:#a3161a}
+.mlab{margin-top:56px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:stretch;padding:clamp(20px,3vw,32px);border:1.5px dashed rgba(27,30,34,.45);border-radius:6px}
+.mlab__copy{display:flex;flex-direction:column;gap:18px;justify-content:center;min-width:0}
+.mlab__copy h3{margin:0;font-size:clamp(24px,2.4vw,32px);line-height:1.05;font-weight:800;font-variation-settings:"wdth" 115;letter-spacing:-.01em}
+.mlab__copy p{margin:0;font-size:16px;color:#3e454c;max-width:44ch}
+.mlab__hint{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#4a5158;display:flex;align-items:center;gap:8px}
+.mlab__hint::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red);animation:blink 1.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+.mlab__read{border-top:1.5px solid var(--steel-ink);padding-top:14px;display:grid;gap:10px}
+.mlab__meter{height:6px;background:rgba(27,30,34,.15);border-radius:6px;overflow:hidden}
+.mlab__meter span{display:block;height:100%;width:0;background:var(--steel-ink);border-radius:6px;transition:width .6s cubic-bezier(.3,1.4,.5,1),background .3s}
+.mlab__read p{margin:0;font-size:15px;min-height:3.2em}
+.mlab__read b{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:2px}
+.mlab[data-state="stick"] .mlab__meter span{background:var(--red)}
+.mlab[data-state="stick"] .mlab__read b{color:var(--red)}
+.mlab[data-state="pass"] .mlab__meter span{background:#1f7a4a}
+.mlab[data-state="pass"] .mlab__read b{color:#1f7a4a}
+
+.bench{position:relative;height:300px;border-radius:4px;background:linear-gradient(180deg,rgba(27,30,34,.06),rgba(27,30,34,.16));box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -24px 40px -30px rgba(0,0,0,.35);touch-action:pan-y;cursor:crosshair;overflow:hidden;min-width:0;-webkit-user-select:none;user-select:none}
+@media (pointer:coarse){.bench{cursor:default}}
+.sample{cursor:pointer}
+.bench__grid{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.4vw,18px);padding:0 clamp(10px,1.6vw,20px) 14px}
+.sample{background:none;border:0;padding:0;cursor:inherit;display:grid;gap:10px;justify-items:stretch;text-align:center;color:var(--steel-ink)}
+.sample__plate{position:relative;height:96px;border-radius:3px;overflow:hidden;box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 -1px 0 rgba(0,0,0,.25) inset,0 10px 18px -10px rgba(0,0,0,.5);transition:transform .5s cubic-bezier(.3,1.6,.5,1);transform-origin:50% 100%}
+.s304 .sample__plate{background:var(--brushed)}
+.s430 .sample__plate{background:var(--brushed);filter:brightness(.86) sepia(.18) saturate(.9)}
+.sfe .sample__plate{background:radial-gradient(14px 10px at 22% 30%,rgba(140,70,30,.55),transparent 70%),radial-gradient(20px 12px at 74% 64%,rgba(150,80,35,.45),transparent 70%),radial-gradient(9px 7px at 58% 22%,rgba(140,70,30,.5),transparent 70%),repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 1px,transparent 1px 3px),linear-gradient(180deg,#4b4f54,#34383c)}
+.sample__lbl{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:500}
+.sample__lbl small{display:block;font-size:10px;opacity:.6;letter-spacing:.06em}
+.sample:focus-visible .sample__plate{outline:2px solid var(--red);outline-offset:3px}
+.sample.is-stuck .sample__plate{transform:translateY(-14px) rotate(-1.5deg);animation:clack .35s cubic-bezier(.3,1.6,.5,1)}
+.sample.is-drop .sample__plate{animation:drop .55s cubic-bezier(.3,1.6,.5,1)}
+@keyframes clack{0%{transform:translateY(0)}55%{transform:translateY(-18px) rotate(-2.5deg)}80%{transform:translateY(-12px) rotate(-1deg)}100%{transform:translateY(-14px) rotate(-1.5deg)}}
+@keyframes drop{0%{transform:translateY(-14px)}60%{transform:translateY(3px)}80%{transform:translateY(-3px)}100%{transform:none}}
+.sample.is-pass .sample__plate::after{content:"✓ não atrai";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;color:#fff;background:#1f7a4a;padding:5px 9px;border-radius:999px;animation:pass .5s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pass{0%{opacity:0;transform:translate(-50%,-30%) scale(.6)}100%{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+.filing{position:absolute;width:9px;height:2px;border-radius:2px;background:#22262a;opacity:.75;transition:transform .5s cubic-bezier(.3,1.5,.5,1);transform:rotate(var(--r))}
+.sfe .filing{background:#c9ced3;opacity:.5}
+
+.magnet{position:absolute;left:0;top:0;width:72px;height:150px;pointer-events:none;will-change:transform;z-index:2;filter:drop-shadow(0 14px 14px rgba(0,0,0,.28))}
+.magnet__body{position:absolute;left:0;top:0;width:72px;height:80px}
+.magnet__field{position:absolute;left:-24px;top:70px;width:120px;height:80px;opacity:0;transition:opacity .25s}
+.magnet__field path{stroke:var(--red);stroke-width:1.5;fill:none;stroke-dasharray:4 5;animation:flow .8s linear infinite}
+.magnet__field path:nth-child(2){animation-duration:1.1s;opacity:.7}
+.magnet__field path:nth-child(3){animation-duration:1.4s;opacity:.45}
+@keyframes flow{to{stroke-dashoffset:-18}}
+.bench.is-shake{animation:shake .3s}
+@keyframes shake{25%{transform:translate(1px,1px)}50%{transform:translate(-1px,0)}75%{transform:translate(1px,-1px)}}
+.spark{position:absolute;width:5px;height:5px;border-radius:50%;background:var(--red);pointer-events:none;z-index:3}
+@media (max-width:900px){.mlab{grid-template-columns:1fr}.bench{height:260px}}
+@media (max-width:900px){.steel__top{grid-template-columns:1fr}.steel__chem{justify-content:flex-start}.el{width:112px}}
+
+/* ---------- processo ---------- */
+.proc{padding-block:clamp(110px,13vw,190px)}
+.proc__head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:72px}
+.proc__list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;position:relative}
+.proc__list::before{content:"";position:absolute;top:27px;left:0;right:0;height:1px;background:var(--line)}
+.proc__list::after{content:"";position:absolute;top:27px;left:0;right:0;height:1px;background:var(--red);transform:scaleX(var(--p,1));transform-origin:left}
+.proc__list li{position:relative;display:flex;flex-direction:column;gap:14px;padding-right:12px}
+.proc__n{width:55px;height:55px;border-radius:50%;display:grid;place-items:center;background:var(--ink);border:1px solid var(--line);font-family:var(--f-mono);font-size:13px;position:relative;z-index:1}
+.proc__list h3{margin:12px 0 0;font-size:24px;line-height:1.1;font-weight:700;font-variation-settings:"wdth" 112}
+.proc__list p{margin:0;color:var(--muted);font-size:16px}
+@media (max-width:900px){
+  .proc__list{grid-template-columns:1fr;gap:40px;padding-left:76px}
+  .proc__list::before,.proc__list::after{top:0;bottom:0;left:27px;right:auto;width:1px;height:auto}
+  .proc__list::after{transform:scaleY(var(--p,1));transform-origin:top}
+  .proc__n{position:absolute;left:-76px;top:-6px}
+  .proc__list h3{margin-top:0}
+}
+
+/* ---------- obras (galeria) ---------- */
+.works{padding-block:0 clamp(110px,13vw,190px)}
+.works__head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:40px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:transparent;padding:10px 16px;border-radius:999px;font-size:14px;cursor:pointer;color:#b9bfc5;transition:all .3s var(--ease)}
+.chip:hover{border-color:#5a6168;color:var(--fg)}
+.chip[aria-pressed="true"]{background:var(--fg);color:var(--ink);border-color:var(--fg)}
+.masonry{columns:3 300px;column-gap:16px}
+@media (max-width:700px){.masonry{columns:2;column-gap:10px}.masonry .tile{margin-bottom:10px}}
+.tile{break-inside:avoid;margin:0 0 16px;position:relative;overflow:hidden;border-radius:4px;cursor:zoom-in;background:var(--plate);display:block;width:100%;padding:0;border:0;transition:opacity .45s var(--ease),transform .45s var(--ease)}
+.tile img{width:100%;height:auto;transition:transform 1s var(--ease)}
+.tile:hover img{transform:scale(1.05)}
+.tile span{position:absolute;left:12px;bottom:10px;font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#fff;opacity:0;transform:translateY(6px);transition:all .4s var(--ease);text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.tile:hover span,.tile:focus-visible span{opacity:1;transform:none}
+.tile.is-out{display:none}
+.lb{position:fixed;inset:0;z-index:90;background:rgba(8,9,10,.94);display:grid;place-items:center;padding:clamp(16px,4vw,48px);opacity:0;pointer-events:none;transition:opacity .4s}
+.lb.is-open{opacity:1;pointer-events:auto}
+.lb img{max-height:84vh;max-width:min(1200px,100%);width:auto;border-radius:4px;transform:scale(.96);transition:transform .5s var(--ease)}
+.lb.is-open img{transform:none}
+.lb__cap{position:absolute;bottom:max(18px,env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.lb button{position:absolute;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);width:48px;height:48px;border-radius:50%;cursor:pointer;display:grid;place-items:center}
+.lb button:hover{background:rgba(255,255,255,.18)}
+.lb svg{width:18px;height:18px}
+.lb__x{top:max(18px,env(safe-area-inset-top,0px));right:18px}
+.lb__p{left:18px;top:50%;transform:translateY(-50%)}
+.lb__n{right:18px;top:50%;transform:translateY(-50%)}
+
+/* ---------- fábrica ---------- */
+.factory{position:relative;min-height:clamp(520px,80vh,820px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.factory__img{position:absolute;inset:-10% 0;z-index:-2}
+.factory__img img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.factory::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,var(--ink) 4%,rgba(12,13,15,.55) 45%,rgba(12,13,15,.2) 100%)}
+.factory__in{width:100%;padding-block:120px 72px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px;align-items:end}
+.factory__in .lead{color:#c4c9ce}
+.rating{display:flex;flex-direction:column;gap:14px;align-items:flex-start;padding:24px;border-radius:6px;background:rgba(12,13,15,.6);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.1)}
+.rating__score{display:flex;align-items:baseline;gap:12px}
+.rating__score b{font-size:56px;line-height:1;font-weight:800;font-variation-settings:"wdth" 115}
+.stars{display:flex;gap:3px;color:#f2b632}
+.stars svg{width:18px;height:18px}
+.rating small{color:var(--muted);font-size:14px}
+.rating a{font-size:14px;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:2px}
+.rating a:hover{border-color:#fff}
+@media (max-width:900px){.factory__in{grid-template-columns:1fr}}
+
+/* ---------- contato ---------- */
+.contact{padding-block:clamp(110px,13vw,190px);position:relative}
+.contact__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
+.contact__big{font-size:clamp(46px,7.6vw,120px);line-height:.92;font-weight:850;font-variation-settings:"wdth" 120;letter-spacing:-.03em;margin:24px 0 32px;text-wrap:balance}
+.contact__big em{font-family:var(--f-serif);font-weight:400;font-style:italic;letter-spacing:0;font-variation-settings:normal;color:var(--steel)}
+.info{list-style:none;margin:40px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.info li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.info small{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.info a,.info span{text-decoration:none;font-size:17px;overflow-wrap:anywhere;user-select:text}
+.info a:hover{color:var(--red-hi)}
+.form{background:var(--plate);border:1px solid var(--line);border-radius:8px;padding:clamp(24px,3vw,40px);display:grid;gap:18px}
+.form h3{margin:0 0 6px;font-size:26px;font-weight:700;font-variation-settings:"wdth" 112;line-height:1.1}
+.form p.note{margin:0;color:var(--muted);font-size:14px}
+.field{display:grid;gap:8px}
+.field label{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.field input,.field select,.field textarea{width:100%;background:var(--ink);border:1px solid var(--line);border-radius:4px;padding:14px 14px;color:var(--fg);font:inherit;font-size:16px;transition:border-color .2s}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:#7b838b}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills input{position:absolute;opacity:0;pointer-events:none}
+.pills label{font-family:var(--f-display);text-transform:none;letter-spacing:0;font-size:14px;color:#b9bfc5;border:1px solid var(--line);padding:9px 14px;border-radius:999px;cursor:pointer;transition:all .25s}
+.pills input:checked+label{background:var(--fg);color:var(--ink);border-color:var(--fg)}
+.pills input:focus-visible+label{outline:2px solid var(--red-hi);outline-offset:2px}
+.form .btn{justify-content:center;width:100%;font-size:16px;padding:18px}
+.err{color:#ff8a8a;font-size:14px;margin:0;min-height:1.2em}
+@media (max-width:900px){.contact__grid{grid-template-columns:1fr}.field-row{grid-template-columns:1fr}.info li{grid-template-columns:1fr;gap:4px}}
+
+/* ---------- footer ---------- */
+.foot{border-top:1px solid var(--line);padding-block:56px 40px;padding-bottom:max(40px,env(safe-area-inset-bottom,0px))}
+.foot__top{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:flex-start}
+.foot__logo{width:min(380px,80vw)}
+.foot nav{display:flex;gap:56px;flex-wrap:wrap}
+.foot nav div{display:grid;gap:10px;align-content:start}
+.foot nav small{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.foot nav a{text-decoration:none;font-size:15px;color:#c4c9ce}
+.foot nav a:hover{color:#fff}
+.foot__bot{margin-top:56px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.foot__bot a{text-decoration:none;color:#c4c9ce}
+.foot__bot a:hover{color:#fff}
+
+/* ---------- WhatsApp flutuante ---------- */
+.wa{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:40;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.55);transition:transform .4s var(--ease);text-decoration:none}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:30px;height:30px;color:#fff}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:ping 2.4s var(--ease) infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.6);opacity:0}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-delay:0s!important;transition-duration:.001ms!important}
+  .pre{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- preloader -->
+<div class="pre" aria-hidden="true">
+  <div class="pre__logo"><img src="img/logo-cromado.png" alt=""></div>
+  <div class="pre__tag">AÇO INOX AISI 304</div>
+  <div class="pre__bar"></div>
+</div>
+
+<!-- nav -->
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a href="#topo" class="nav__logo" aria-label="Rodinox, início"><img src="img/logo-branco.png" alt="Rodinox" width="114" height="34"></a>
+    <ul class="nav__links">
+      <li><a href="#produtos">Produtos</a></li>
+      <li><a href="#lojista">Lojista</a></li>
+      <li><a href="#detalhes">Detalhes</a></li>
+      <li><a href="#inox-304">Inox 304</a></li>
+      <li><a href="#obras">Obras</a></li>
+      <li><a href="#fabrica">Fábrica</a></li>
+    </ul>
+    <a class="btn nav__cta" href="#contato">Pedir orçamento</a>
+    <button class="nav__menu" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Menu">
+  <a href="#produtos">Produtos</a>
+  <a href="#lojista">Lojista</a>
+  <a href="#detalhes">Detalhes</a>
+  <a href="#inox-304">Inox 304</a>
+  <a href="#obras">Obras</a>
+  <a href="#fabrica">Fábrica</a>
+  <a class="btn" href="#contato">Pedir orçamento</a>
+</nav>
+
+<main id="topo">
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero__media"><img width="2073" height="1086" src="img/churrasqueira-hero-3.webp" alt="Churrasqueira embutida Rodinox em inox polido, com grelhas e espetos giratórios, em parede de porcelanato" fetchpriority="high"></div>
+  <div class="hero__glow"></div>
+  <div class="wrap hero__in">
+    <div>
+      <p class="eyebrow h-in">Fabricante · Ascurra, SC</p>
+      <h1 class="h1"><span class="ln"><span>Peças em inox</span></span><span class="ln"><span>que <em>transformam</em></span></span><span class="ln"><span>ambientes.</span></span></h1>
+      <p class="hero__sub h-in">Churrasqueiras, corrimãos, guarda-corpos, bancadas e acessórios para banheiro em aço inox 304. Projetados e fabricados por nós, no Vale do Itajaí.</p>
+      <div class="hero__ctas h-in">
+        <a class="btn" href="https://wa.me/5547988254572?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+          Orçamento no WhatsApp
+        </a>
+        <a class="btn ghost" href="#produtos">Ver produtos</a>
+      </div>
+    </div>
+    <div class="hero__aside h-in">
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track" id="marquee">
+    <div class="marquee__item"><span>Churrasqueiras</span><i></i><span class="o">Corrimãos</span><i></i><span>Guarda-corpos</span><i></i><span class="o">Bancadas</span><i></i><span>Acessórios para banheiro</span><i></i><span class="o">Inox 304</span><i></i></div>
+    <div class="marquee__item"><span>Churrasqueiras</span><i></i><span class="o">Corrimãos</span><i></i><span>Guarda-corpos</span><i></i><span class="o">Bancadas</span><i></i><span>Acessórios para banheiro</span><i></i><span class="o">Inox 304</span><i></i></div>
+  </div>
+</div>
+
+<!-- MANIFESTO -->
+<section class="manifesto">
+  <div class="wrap manifesto__grid">
+    <p class="eyebrow">Por que Rodinox</p>
+    <p class="manifesto__text" id="manifesto">Inox não é tudo igual. Aqui a matéria-prima é o <strong>304</strong>, o mesmo aço das cozinhas industriais: não enferruja, não pede pintura e mantém o brilho por anos. Cada peça sai da nossa fábrica com <em>acabamento de vitrine</em> e a marca gravada no metal.</p>
+  </div>
+</section>
+
+<!-- PRODUTOS -->
+<section class="lines" id="produtos">
+  <div class="wrap lines__head">
+    <div style="display:grid;gap:20px">
+      <p class="eyebrow">Linhas de produto</p>
+      <h2 class="h2">Do fogo<br>à <em>escada</em>.</h2>
+    </div>
+    <p class="lead">Quatro linhas, um só padrão de acabamento. Cada projeto é feito sob as medidas do seu espaço.</p>
+  </div>
+  <div class="lines__pin" id="linesPin">
+    <div class="lines__track" id="linesTrack">
+      <a class="card" href="#obras" data-filter="churrasqueiras">
+        <div class="card__img"><img width="1600" height="930" src="img/churrasqueira-dupla-iluminada.webp" alt="Duas churrasqueiras embutidas em inox com iluminação quente" loading="lazy"><span class="card__num">01 / 04</span><span class="card__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <h3>Churrasqueiras</h3>
+        <p>Embutidas, rotativas e portáteis. Grelhas, espetos e engrenagens em inox maciço, com a marca gravada.</p>
+        <ul class="card__tags"><li>Embutida</li><li>Rotativa</li><li>Portátil</li></ul>
+      </a>
+      <a class="card" href="#obras" data-filter="guarda-corpos">
+        <div class="card__img"><img width="1280" height="1600" src="img/corrimao-escada-vidro.webp" alt="Corrimão de inox com vidro em escada de mármore branco" loading="lazy"><span class="card__num">02 / 04</span><span class="card__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <h3>Corrimãos</h3>
+        <p>Para escadas internas e externas, com ou sem vidro. Tubos polidos, conexões limpas e firmeza na mão.</p>
+        <ul class="card__tags"><li>Com vidro</li><li>Parede</li><li>Escada</li></ul>
+      </a>
+      <a class="card" href="#obras" data-filter="guarda-corpos">
+        <div class="card__img"><img width="853" height="1280" src="img/guarda-corpo-curvo.webp" alt="Guarda-corpo curvo em inox e vidro em área externa" loading="lazy"><span class="card__num">03 / 04</span><span class="card__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <h3>Guarda-corpos</h3>
+        <p>Sacadas, varandas e mezaninos. Inclusive em curva, acompanhando o desenho da obra.</p>
+        <ul class="card__tags"><li>Sacada</li><li>Curvo</li><li>Vidro</li></ul>
+      </a>
+      <a class="card" href="#obras" data-filter="bancadas">
+        <div class="card__img"><img width="1200" height="1800" src="img/bancada-inox-01.webp" alt="Mesa e bancada em inox com prateleira gradeada" loading="lazy"><span class="card__num">04 / 04</span><span class="card__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <h3>Bancadas e mesas</h3>
+        <p>Para cozinhas profissionais, áreas gourmet e indústria. Superfície higiênica, fácil de limpar.</p>
+        <ul class="card__tags"><li>Cozinha</li><li>Gourmet</li><li>Industrial</li></ul>
+      </a>
+    </div>
+    <div class="lines__progress"><span id="linesBar"></span></div>
+  </div>
+</section>
+
+<!-- LOJISTA -->
+<section class="shop" id="lojista">
+  <div class="wrap">
+    <div class="shop__head">
+      <div style="display:grid;gap:20px">
+        <p class="eyebrow">Linha lojista · itens em série</p>
+        <h2 class="h2">Produtos exclusivo<br>para <em>lojista</em>.</h2>
+      </div>
+      <p class="lead">Acessórios para banheiro produzidos em série, em vários acabamentos, para você revender na sua loja. Toque nas cores para ver cada acabamento.</p>
+    </div>
+    <div class="shop__grid">
+      <article class="pc">
+        <div class="pc__img"><img src="img/lojista/lix52-escovado.webp" alt="Lixeira quadrada 5,2 L – Inox escovado" width="800" height="800" loading="lazy"></div>
+        <div class="pc__body">
+          <h3>Lixeira quadrada 5,2 L</h3>
+          <p class="pc__spec">Inox 430 · tampa sobreposta</p>
+          <div class="pc__fin"><div class="pc__sw" role="group" aria-label="Acabamentos"><button type="button" class="sw sw-esc" data-src="img/lojista/lix52-escovado.webp" data-name="Inox escovado" aria-label="Inox escovado" aria-pressed="true"></button><button type="button" class="sw sw-pol" data-src="img/lojista/lix52-polido.webp" data-name="Inox polido" aria-label="Inox polido" aria-pressed="false"></button><button type="button" class="sw sw-db" data-src="img/lojista/lix52-dourado-brilho.webp" data-name="Dourado brilho" aria-label="Dourado brilho" aria-pressed="false"></button><button type="button" class="sw sw-df" data-src="img/lojista/lix52-dourado-fosco.webp" data-name="Dourado fosco" aria-label="Dourado fosco" aria-pressed="false"></button><button type="button" class="sw sw-pr" data-src="img/lojista/lix52-preto.webp" data-name="Preto fosco" aria-label="Preto fosco" aria-pressed="false"></button><button type="button" class="sw sw-br" data-src="img/lojista/lix52-branco.webp" data-name="Branco" aria-label="Branco" aria-pressed="false"></button></div><span class="pc__fname">Inox escovado</span></div>
+        </div>
+      </article>
+      <article class="pc">
+        <div class="pc__img"><img src="img/lojista/lix78-polido.webp" alt="Lixeira quadrada 7,8 L – Inox polido" width="800" height="800" loading="lazy"></div>
+        <div class="pc__body">
+          <h3>Lixeira quadrada 7,8 L</h3>
+          <p class="pc__spec">Inox 430 · tampa sobreposta</p>
+          <div class="pc__fin"><div class="pc__sw" role="group" aria-label="Acabamentos"><button type="button" class="sw sw-pol" data-src="img/lojista/lix78-polido.webp" data-name="Inox polido" aria-label="Inox polido" aria-pressed="true"></button><button type="button" class="sw sw-esc" data-src="img/lojista/lix78-escovado.webp" data-name="Inox escovado" aria-label="Inox escovado" aria-pressed="false"></button><button type="button" class="sw sw-db" data-src="img/lojista/lix78-dourado-brilho.webp" data-name="Dourado brilho" aria-label="Dourado brilho" aria-pressed="false"></button><button type="button" class="sw sw-df" data-src="img/lojista/lix78-dourado-fosco.webp" data-name="Dourado fosco" aria-label="Dourado fosco" aria-pressed="false"></button><button type="button" class="sw sw-br" data-src="img/lojista/lix78-branco.webp" data-name="Branco" aria-label="Branco" aria-pressed="false"></button></div><span class="pc__fname">Inox polido</span></div>
+        </div>
+      </article>
+      <article class="pc">
+        <div class="pc__img"><img src="img/lojista/paplix-polido.webp" alt="Papeleira com lixeira 7,8 L – Inox polido" width="800" height="800" loading="lazy"></div>
+        <div class="pc__body">
+          <h3>Papeleira com lixeira 7,8 L</h3>
+          <p class="pc__spec">Papeleira de chão com lixeira acoplada</p>
+          <div class="pc__fin"><div class="pc__sw" role="group" aria-label="Acabamentos"><button type="button" class="sw sw-pol" data-src="img/lojista/paplix-polido.webp" data-name="Inox polido" aria-label="Inox polido" aria-pressed="true"></button><button type="button" class="sw sw-pr" data-src="img/lojista/paplix-preto.webp" data-name="Preto fosco" aria-label="Preto fosco" aria-pressed="false"></button><button type="button" class="sw sw-df" data-src="img/lojista/paplix-dourado-fosco.webp" data-name="Dourado fosco" aria-label="Dourado fosco" aria-pressed="false"></button></div><span class="pc__fname">Inox polido</span></div>
+        </div>
+      </article>
+      <article class="pc">
+        <div class="pc__img"><img src="img/lojista/pap1-polido.webp" alt="Papeleira de chão simples – Inox polido" width="800" height="800" loading="lazy"></div>
+        <div class="pc__body">
+          <h3>Papeleira de chão simples</h3>
+          <p class="pc__spec">Inox 304 · 1 suporte</p>
+          <div class="pc__fin"><div class="pc__sw" role="group" aria-label="Acabamentos"><button type="button" class="sw sw-pol" data-src="img/lojista/pap1-polido.webp" data-name="Inox polido" aria-label="Inox polido" aria-pressed="true"></button><button type="button" class="sw sw-db" data-src="img/lojista/pap1-dourado-brilho.webp" data-name="Dourado brilho" aria-label="Dourado brilho" aria-pressed="false"></button><button type="button" class="sw sw-df" data-src="img/lojista/pap1-dourado-fosco.webp" data-name="Dourado fosco" aria-label="Dourado fosco" aria-pressed="false"></button></div><span class="pc__fname">Inox polido</span></div>
+        </div>
+      </article>
+      <article class="pc">
+        <div class="pc__img"><img src="img/lojista/pap2u-polido.webp" alt="Papeleira de chão unilateral – Inox polido" width="800" height="800" loading="lazy"></div>
+        <div class="pc__body">
+          <h3>Papeleira de chão unilateral</h3>
+          <p class="pc__spec">Inox 304 · 2 suportes</p>
+          <div class="pc__fin"><div class="pc__sw" role="group" aria-label="Acabamentos"><button type="button" class="sw sw-pol" data-src="img/lojista/pap2u-polido.webp" data-name="Inox polido" aria-label="Inox polido" aria-pressed="true"></button><button type="button" class="sw sw-df" data-src="img/lojista/pap2u-dourado-fosco.webp" data-name="Dourado fosco" aria-label="Dourado fosco" aria-pressed="false"></button><button type="button" class="sw sw-pr" data-src="img/lojista/pap2u-preto.webp" data-name="Preto fosco" aria-label="Preto fosco" aria-pressed="false"></button></div><span class="pc__fname">Inox polido</span></div>
+        </div>
+      </article>
+      <article class="pc">
+        <div class="pc__img"><img src="img/lojista/pap2b-polido.webp" alt="Papeleira de chão bilateral – Inox polido" width="800" height="800" loading="lazy"></div>
+        <div class="pc__body">
+          <h3>Papeleira de chão bilateral</h3>
+          <p class="pc__spec">Inox 304 · 2 suportes</p>
+          <div class="pc__fin"><div class="pc__sw" role="group" aria-label="Acabamentos"><button type="button" class="sw sw-pol" data-src="img/lojista/pap2b-polido.webp" data-name="Inox polido" aria-label="Inox polido" aria-pressed="true"></button><button type="button" class="sw sw-pr" data-src="img/lojista/pap2b-preto.webp" data-name="Preto fosco" aria-label="Preto fosco" aria-pressed="false"></button></div><span class="pc__fname">Inox polido</span></div>
+        </div>
+      </article>
+      <article class="pc">
+        <div class="pc__img"><img src="img/lojista/toa-polido.webp" alt="Toalheiro de bancada – Inox polido" width="800" height="800" loading="lazy"></div>
+        <div class="pc__body">
+          <h3>Toalheiro de bancada</h3>
+          <p class="pc__spec">Inox 304</p>
+          <div class="pc__fin"><div class="pc__sw" role="group" aria-label="Acabamentos"><button type="button" class="sw sw-pol" data-src="img/lojista/toa-polido.webp" data-name="Inox polido" aria-label="Inox polido" aria-pressed="true"></button><button type="button" class="sw sw-db" data-src="img/lojista/toa-dourado-brilho.webp" data-name="Dourado brilho" aria-label="Dourado brilho" aria-pressed="false"></button><button type="button" class="sw sw-df" data-src="img/lojista/toa-dourado-fosco.webp" data-name="Dourado fosco" aria-label="Dourado fosco" aria-pressed="false"></button><button type="button" class="sw sw-pr" data-src="img/lojista/toa-preto.webp" data-name="Preto fosco" aria-label="Preto fosco" aria-pressed="false"></button></div><span class="pc__fname">Inox polido</span></div>
+        </div>
+      </article>
+      <article class="pc pc--cta">
+        <p class="eyebrow" style="color:#c4c9ce">Para lojistas</p>
+        <h3>Revenda Rodinox na sua loja.</h3>
+        <p>Peça a tabela de revenda e as condições para lojistas direto com a fábrica.</p>
+        <a class="btn" href="https://wa.me/5547988254572?text=Ol%C3%A1%2C%20sou%20lojista%20e%20gostaria%20da%20tabela%20de%20revenda%20dos%20acess%C3%B3rios%20Rodinox." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+          Pedir tabela
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DETALHE -->
+<section class="detail" id="detalhes">
+  <div class="wrap detail__grid">
+    <div class="detail__copy">
+      <p class="eyebrow">Acabamento</p>
+      <h2 class="h2">O detalhe leva o <em>nosso nome</em>.</h2>
+      <p class="lead">Na engrenagem do espeto rotativo e na chapa da churrasqueira portátil, a marca Rodinox vai gravada na peça. É o tipo de cuidado que aparece de perto e dura muitos churrascos.</p>
+      <a class="btn ghost" href="#obras" style="align-self:flex-start">Ver obras entregues</a>
+    </div>
+    <figure class="ph detail__a" style="margin:0"><img width="1600" height="1280" src="img/detalhe-engrenagem.webp" alt="Engrenagem de espeto rotativo com a marca Rodinox gravada" loading="lazy" data-par="1"><figcaption>Engrenagem gravada</figcaption></figure>
+    <figure class="ph detail__b" style="margin:0"><img width="1066" height="1600" src="img/detalhe-espeto-01.webp" alt="Detalhe do espeto giratório em inox polido" loading="lazy" data-par="1"><figcaption>Espeto giratório</figcaption></figure>
+    <figure class="ph detail__c" style="margin:0"><img width="900" height="1600" src="img/churrasqueira-portatil-02.webp" alt="Churrasqueira portátil Rodinox com a marca gravada na chapa" loading="lazy" data-par="1"><figcaption>Chapa com a marca</figcaption></figure>
+  </div>
+  <div class="detail__big" aria-hidden="true">RODINOX</div>
+</section>
+
+<!-- INOX 304 -->
+<section class="steel brushed" id="inox-304">
+  <div class="wrap">
+    <div class="steel__top">
+      <div style="display:grid;gap:22px">
+        <p class="eyebrow">O material</p>
+        <h2 class="h2">Por que <em>304</em>?</h2>
+        <p class="lead">O número define a liga. No 304 entram cromo e níquel na medida certa para resistir à umidade, à gordura e ao calor do dia a dia.</p>
+      </div>
+      <div class="steel__chem" aria-label="Composição típica do aço inox 304">
+        <div class="el"><div class="row"><span>24</span><span>Cromo</span></div><b>Cr</b><span class="pc">≈ 18%</span></div>
+        <div class="el"><div class="row"><span>28</span><span>Níquel</span></div><b>Ni</b><span class="pc">≈ 8%</span></div>
+        <div class="el"><div class="row"><span>26</span><span>Ferro</span></div><b>Fe</b><span class="pc">base</span></div>
+      </div>
+    </div>
+    <div class="cmp" role="region" aria-label="Comparativo de materiais" tabindex="0">
+      <table>
+        <thead><tr><th>Característica</th><th class="hl">Inox 304 · Rodinox</th><th>Inox 430</th><th>Ferro pintado</th></tr></thead>
+        <tbody>
+          <tr><th>Resistência à ferrugem</th><td class="hl"><span class="dot g"></span>Alta</td><td><span class="dot y"></span>Média</td><td><span class="dot r"></span>Depende da pintura</td></tr>
+          <tr><th>Contém níquel</th><td class="hl"><span class="dot g"></span>Sim, cerca de 8%</td><td><span class="dot r"></span>Não</td><td><span class="dot r"></span>Não</td></tr>
+          <tr><th>Área externa e litoral</th><td class="hl"><span class="dot g"></span>Indicado</td><td><span class="dot y"></span>Com ressalvas</td><td><span class="dot r"></span>Exige manutenção</td></tr>
+          <tr><th>Repintura</th><td class="hl"><span class="dot g"></span>Nunca</td><td><span class="dot g"></span>Nunca</td><td><span class="dot r"></span>Periódica</td></tr>
+          <tr><th>Limpeza</th><td class="hl"><span class="dot g"></span>Pano e detergente neutro</td><td><span class="dot g"></span>Pano e detergente neutro</td><td><span class="dot y"></span>Cuidado com a tinta</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="mlab" id="mlab" data-state="idle">
+      <div class="mlab__copy">
+        <h3>Teste do ímã</h3>
+        <p>Na dúvida sobre o material, encoste um ímã. O inox 304 atrai pouco ou nada; o 430 e o ferro grudam na hora. Faça o teste aqui.</p>
+        <span class="mlab__hint" id="mHint">Passe o ímã sobre as chapas</span>
+        <div class="mlab__read" aria-live="polite">
+          <div class="mlab__meter" aria-hidden="true"><span id="mMeter"></span></div>
+          <p id="mRead"><b>Aguardando teste</b>Escolha uma chapa para medir a atração.</p>
+        </div>
+      </div>
+      <div class="bench" id="bench">
+        <div class="magnet" id="magnet" aria-hidden="true">
+          <svg class="magnet__body" viewBox="0 0 72 80"><defs><linearGradient id="mgR" x1="0" x2="1"><stop offset="0" stop-color="#7d0f13"/><stop offset=".45" stop-color="#d42a2f"/><stop offset="1" stop-color="#8f1216"/></linearGradient><linearGradient id="mgS" x1="0" x2="1"><stop offset="0" stop-color="#8c939a"/><stop offset=".5" stop-color="#f4f6f7"/><stop offset="1" stop-color="#7a8188"/></linearGradient></defs><path d="M8 62V36a28 28 0 0 1 56 0v26H46V36a10 10 0 0 0-20 0v26Z" fill="url(#mgR)"/><rect x="8" y="62" width="18" height="16" fill="url(#mgS)"/><rect x="46" y="62" width="18" height="16" fill="url(#mgS)"/><path d="M14 30a22 22 0 0 1 14-14" stroke="rgba(255,255,255,.45)" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+          <svg class="magnet__field" id="mField" viewBox="0 0 120 80"><path d="M41 4C41 30 79 30 79 4"/><path d="M35 4C33 46 87 46 85 4"/><path d="M29 4C24 64 96 64 91 4"/></svg>
+        </div>
+        <div class="bench__grid">
+          <button class="sample s304" type="button" data-k="304"><span class="sample__plate"></span><span class="sample__lbl">Inox 304<small>Rodinox</small></span></button>
+          <button class="sample s430" type="button" data-k="430"><span class="sample__plate"></span><span class="sample__lbl">Inox 430<small>comum</small></span></button>
+          <button class="sample sfe" type="button" data-k="fe"><span class="sample__plate"></span><span class="sample__lbl">Ferro<small>pintado</small></span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESSO -->
+<section class="proc">
+  <div class="wrap">
+    <div class="proc__head">
+      <div style="display:grid;gap:20px">
+        <p class="eyebrow">Como funciona</p>
+        <h2 class="h2">Da medida<br>à <em>entrega</em>.</h2>
+      </div>
+      <p class="lead">Quem mede é quem projeta, e quem projeta é quem fabrica. Sem intermediário entre você e a peça pronta.</p>
+    </div>
+    <ol class="proc__list" id="proc">
+      <li><span class="proc__n">01</span><h3>Conversa e medidas</h3><p>Você conta o que precisa pelo WhatsApp e manda fotos do espaço. A gente tira as medidas.</p></li>
+      <li><span class="proc__n">02</span><h3>Projeto</h3><p>Definimos modelo, dimensões e acabamento, polido ou escovado, e você aprova o orçamento.</p></li>
+      <li><span class="proc__n">03</span><h3>Fabricação</h3><p>Corte, dobra, solda e polimento na nossa fábrica em Ascurra, em inox 304.</p></li>
+      <li><span class="proc__n">04</span><h3>Entrega e instalação</h3><p>A peça chega pronta e é instalada com o mesmo cuidado com que foi feita.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- OBRAS -->
+<section class="works" id="obras">
+  <div class="wrap">
+    <div class="works__head">
+      <div style="display:grid;gap:20px">
+        <p class="eyebrow">Obras entregues</p>
+        <h2 class="h2">Feito por nós.</h2>
+      </div>
+      <div class="chips" role="group" aria-label="Filtrar obras">
+        <button class="chip" aria-pressed="true" data-f="todos">Todos</button>
+        <button class="chip" aria-pressed="false" data-f="churrasqueiras">Churrasqueiras</button>
+        <button class="chip" aria-pressed="false" data-f="guarda-corpos">Corrimãos e guarda-corpos</button>
+        <button class="chip" aria-pressed="false" data-f="bancadas">Bancadas</button>
+      </div>
+    </div>
+    <div class="masonry" id="masonry">
+      <button class="tile" data-c="churrasqueiras"><img width="1066" height="1600" src="img/churrasqueira-embutida-02.webp" alt="Churrasqueira embutida em inox com dois níveis de grelha" loading="lazy"><span>Churrasqueira embutida</span></button>
+      <button class="tile" data-c="guarda-corpos"><img width="1280" height="853" src="img/guarda-corpo-sacada.webp" alt="Guarda-corpo em inox e vidro em sacada circular" loading="lazy"><span>Guarda-corpo de sacada</span></button>
+      <button class="tile" data-c="churrasqueiras"><img width="1280" height="1600" src="img/churrasqueira-portatil-01.webp" alt="Churrasqueira portátil Rodinox em inox espelhado" loading="lazy"><span>Churrasqueira portátil</span></button>
+      <button class="tile" data-c="bancadas"><img width="1200" height="1800" src="img/bancada-inox-02.webp" alt="Bancada de inox com cuba em cozinha" loading="lazy"><span>Bancada com cuba</span></button>
+      <button class="tile" data-c="churrasqueiras"><img width="1280" height="853" src="img/churrasqueira-rotativa.webp" alt="Churrasqueira com espetos rotativos em inox" loading="lazy"><span>Espetos rotativos</span></button>
+      <button class="tile" data-c="guarda-corpos"><img width="1280" height="1600" src="img/corrimao-interno.webp" alt="Corrimão de inox e vidro em escada interna" loading="lazy"><span>Corrimão interno</span></button>
+      <button class="tile" data-c="churrasqueiras"><img width="1600" height="1066" src="img/churrasqueira-embutida-03.webp" alt="Churrasqueira embutida com moldura de inox polido" loading="lazy"><span>Moldura polida</span></button>
+      <button class="tile" data-c="guarda-corpos"><img width="1600" height="1066" src="img/guarda-corpo-varanda.webp" alt="Guarda-corpo de inox e vidro em varanda" loading="lazy"><span>Guarda-corpo de varanda</span></button>
+      <button class="tile" data-c="churrasqueiras"><img width="1066" height="1600" src="img/detalhe-espeto-02.webp" alt="Detalhe de espeto em inox com a marca Rodinox" loading="lazy"><span>Detalhe do espeto</span></button>
+      <button class="tile" data-c="churrasqueiras"><img width="1280" height="853" src="img/grelhas-espetos.webp" alt="Grelhas e espetos em inox" loading="lazy"><span>Grelhas e espetos</span></button>
+      <button class="tile" data-c="bancadas"><img width="1200" height="1800" src="img/bancada-inox-01.webp" alt="Mesa de inox com prateleira inferior" loading="lazy"><span>Mesa com prateleira</span></button>
+      <button class="tile" data-c="churrasqueiras"><img width="900" height="1600" src="img/churrasqueira-portatil-03.webp" alt="Churrasqueira portátil Rodinox de corpo inteiro" loading="lazy"><span>Portátil com carrinho</span></button>
+      <button class="tile" data-c="guarda-corpos"><img width="853" height="1280" src="img/guarda-corpo-curvo.webp" alt="Guarda-corpo curvo em inox" loading="lazy"><span>Guarda-corpo curvo</span></button>
+      <button class="tile" data-c="churrasqueiras"><img width="1280" height="853" src="img/espetos-grelha.webp" alt="Espetos sobre grelha de inox" loading="lazy"><span>Espetos e grelha</span></button>
+      <button class="tile" data-c="churrasqueiras"><img width="1600" height="930" src="img/churrasqueira-dupla-iluminada.webp" alt="Duas churrasqueiras embutidas iluminadas" loading="lazy"><span>Churrasqueira dupla</span></button>
+      <button class="tile" data-c="guarda-corpos"><img width="1280" height="1600" src="img/corrimao-escada-vidro.webp" alt="Corrimão com vidro em escada de mármore" loading="lazy"><span>Corrimão com vidro</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- FÁBRICA -->
+<section class="factory" id="fabrica">
+  <div class="factory__img"><img width="1440" height="1800" src="img/fabrica-ascurra.webp" alt="Fachada da fábrica Rodinox em Ascurra, SC" loading="lazy" id="factoryImg"></div>
+  <div class="wrap factory__in">
+    <div style="display:grid;gap:22px">
+      <p class="eyebrow" style="color:#c4c9ce">A fábrica</p>
+      <h2 class="h2">Direto da<br><em>fábrica</em>.</h2>
+      <p class="lead">Nossa sede fica às margens da BR-470, em Ascurra. É lá que cada peça é cortada, soldada e polida antes de chegar até você.</p>
+      <a class="btn ghost" style="justify-self:start" href="https://www.google.com/maps/search/?api=1&query=Rodinox%20BR-470%20KM%2090%20Ascurra%20SC" target="_blank" rel="noopener">Como chegar</a>
+    </div>
+    <div class="rating">
+      <div class="rating__score"><b>5,0</b><div class="stars" aria-label="5 de 5 estrelas">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7L12 17.8 5.8 21.2l1.4-7L2 9.4l7-.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7L12 17.8 5.8 21.2l1.4-7L2 9.4l7-.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7L12 17.8 5.8 21.2l1.4-7L2 9.4l7-.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7L12 17.8 5.8 21.2l1.4-7L2 9.4l7-.8Z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .8-5.2 4.8 1.4 7L12 17.8 5.8 21.2l1.4-7L2 9.4l7-.8Z"/></svg>
+      </div></div>
+      <small>Nota no Google</small>
+      <a href="https://g.page/r/CcSRiNDAskRWEAE/review" target="_blank" rel="noopener">Já é cliente? Avalie a Rodinox</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contact" id="contato">
+  <div class="wrap contact__grid">
+    <div>
+      <p class="eyebrow">Orçamento</p>
+      <p class="contact__big">Vamos dar <em>forma</em> ao seu projeto.</p>
+      <p class="lead">Conte o que você precisa e, se puder, mande uma foto do espaço. A resposta vem pelo WhatsApp, direto de quem fabrica.</p>
+      <ul class="info">
+        <li><small>WhatsApp</small><a href="https://wa.me/5547988254572" target="_blank" rel="noopener">(47) 98825-4572</a></li>
+        <li><small>E-mail</small><a href="mailto:vendas@rodinox.com.br">vendas@rodinox.com.br</a></li>
+        <li><small>Endereço</small><span>BR-470, KM 90, nº 2240 · Estação<br>Ascurra, SC · 89138-000</span></li>
+        <li><small>Instagram</small><a href="https://www.instagram.com/rodinox/" target="_blank" rel="noopener">@rodinox</a></li>
+      </ul>
+    </div>
+    <form class="form" id="quote" novalidate>
+      <h3>Pedir orçamento</h3>
+      <p class="note">Ao enviar, abrimos o WhatsApp com a sua mensagem pronta.</p>
+      <div class="field">
+        <span class="field-lbl" style="font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">O que você procura</span>
+        <div class="pills" role="radiogroup" aria-label="Produto">
+          <input type="radio" name="prod" id="p1" value="Churrasqueira" checked><label for="p1">Churrasqueira</label>
+          <input type="radio" name="prod" id="p2" value="Corrimão"><label for="p2">Corrimão</label>
+          <input type="radio" name="prod" id="p3" value="Guarda-corpo"><label for="p3">Guarda-corpo</label>
+          <input type="radio" name="prod" id="p4" value="Bancada ou mesa"><label for="p4">Bancada ou mesa</label>
+          <input type="radio" name="prod" id="p5" value="Acessórios para banheiro"><label for="p5">Banheiro</label>
+          <input type="radio" name="prod" id="p6" value="Outro projeto"><label for="p6">Outro</label>
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="fName">Seu nome</label><input id="fName" name="nome" autocomplete="name" placeholder="Como podemos te chamar?"></div>
+        <div class="field"><label for="fCity">Cidade</label><input id="fCity" name="cidade" autocomplete="address-level2" placeholder="Ex.: Blumenau"></div>
+      </div>
+      <div class="field"><label for="fMsg">Detalhes do projeto</label><textarea id="fMsg" name="msg" placeholder="Medidas aproximadas, tipo de ambiente, prazo..."></textarea></div>
+      <p class="err" id="fErr" role="alert"></p>
+      <button class="btn" type="submit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+        Enviar pelo WhatsApp
+      </button>
+      <a id="waOut" href="#" target="_blank" rel="noopener" hidden>abrir</a>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <img class="foot__logo" src="img/logo-cromado.webp" alt="Rodinox" loading="lazy" width="380" height="119">
+      <nav aria-label="Rodapé">
+        <div><small>Produtos</small><a href="#produtos">Churrasqueiras</a><a href="#produtos">Corrimãos</a><a href="#produtos">Guarda-corpos</a><a href="#produtos">Bancadas</a><a href="#lojista">Linha lojista</a></div>
+        <div><small>Empresa</small><a href="#inox-304">Inox 304</a><a href="#obras">Obras</a><a href="#fabrica">Fábrica</a><a href="#contato">Orçamento</a></div>
+        <div><small>Redes</small><a href="https://www.instagram.com/rodinox/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/5547988254572" target="_blank" rel="noopener">WhatsApp</a><a href="https://g.page/r/CcSRiNDAskRWEAE/review" target="_blank" rel="noopener">Google</a></div>
+      </nav>
+    </div>
+    <div class="foot__bot">
+      <span>© <span id="yr">2026</span> Rodinox Ind. e Com. Ltda · Ascurra, SC</span>
+      <a href="https://www.instagram.com/l2.midias/" target="_blank" rel="noopener">Desenvolvido por L2 Mídias</a>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/5547988254572?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+</a>
+
+<!-- lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada" aria-hidden="true">
+  <img id="lbImg" alt="">
+  <p class="lb__cap" id="lbCap"></p>
+  <button class="lb__x" id="lbX" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="lb__p" id="lbP" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <button class="lb__n" id="lbN" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hasG = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
+  var $ = function(s,c){return (c||document).querySelector(s)};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  try{ $('#yr').textContent = new Date().getFullYear(); }catch(e){}
+
+  /* ---- smooth scroll ---- */
+  var lenis = null;
+  if(!reduce && typeof window.Lenis !== 'undefined'){
+    try{
+      lenis = new Lenis({duration:1.15,smoothWheel:true});
+      if(hasG){
+        lenis.on('scroll', ScrollTrigger.update);
+        gsap.ticker.add(function(t){lenis.raf(t*1000)});
+        gsap.ticker.lagSmoothing(0);
+      } else {
+        (function raf(t){lenis.raf(t);requestAnimationFrame(raf)})();
+      }
+    }catch(e){lenis=null}
+  }
+  function goTo(target){
+    var el = typeof target==='string' ? $(target) : target;
+    if(!el) return;
+    if(lenis) lenis.scrollTo(el,{offset:-10,duration:1.4});
+    else el.scrollIntoView({behavior:reduce?'auto':'smooth'});
+  }
+
+  /* ---- nav ---- */
+  var nav = $('#nav'), drawer = $('#drawer'), menuBtn = $('#menuBtn'), lastY = 0;
+  function onScroll(){
+    var y = window.scrollY || 0;
+    nav.classList.toggle('is-solid', y > 40);
+    nav.classList.toggle('is-hidden', y > 500 && y > lastY && !nav.classList.contains('is-open'));
+    lastY = y;
+  }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  function setMenu(open){
+    nav.classList.toggle('is-open',open); drawer.classList.toggle('is-open',open);
+    menuBtn.setAttribute('aria-expanded',open); menuBtn.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');
+    if(lenis){ open ? lenis.stop() : lenis.start(); }
+  }
+  menuBtn.addEventListener('click', function(){ setMenu(!nav.classList.contains('is-open')); });
+  $$('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href'); if(id.length < 2) return;
+      var t = $(id); if(!t) return;
+      e.preventDefault(); setMenu(false);
+      var f = a.getAttribute('data-filter'); if(f) applyFilter(f);
+      goTo(t);
+    });
+  });
+
+  /* ---- hero light + nameplate specular ---- */
+  var hero = $('#hero');
+  if(!reduce && window.matchMedia('(pointer:fine)').matches){
+    hero.addEventListener('pointermove', function(e){
+      var r = hero.getBoundingClientRect();
+      hero.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      hero.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  }
+
+  /* ---- gallery filter + lightbox ---- */
+  var tiles = $$('.tile'), chips = $$('.chip');
+  function applyFilter(f){
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.f === f ? 'true' : 'false'); });
+    tiles.forEach(function(t){ t.classList.toggle('is-out', !(f === 'todos' || t.dataset.c === f)); });
+    if(hasG){
+      var vis = tiles.filter(function(t){return !t.classList.contains('is-out')});
+      gsap.fromTo(vis,{opacity:0,y:24},{opacity:1,y:0,duration:.6,stagger:.04,ease:'power3.out',overwrite:true});
+      ScrollTrigger.refresh();
+    }
+  }
+  chips.forEach(function(c){ c.addEventListener('click', function(){ applyFilter(c.dataset.f); }); });
+
+  var lb = $('#lb'), lbImg = $('#lbImg'), lbCap = $('#lbCap'), cur = 0, lastFocus = null;
+  function visibleTiles(){ return tiles.filter(function(t){return !t.classList.contains('is-out')}); }
+  function show(i){
+    var v = visibleTiles(); if(!v.length) return;
+    cur = (i + v.length) % v.length;
+    var im = $('img', v[cur]);
+    lbImg.src = im.currentSrc || im.src; lbImg.alt = im.alt; lbCap.textContent = $('span', v[cur]).textContent;
+  }
+  function openLb(t){
+    lastFocus = t; show(visibleTiles().indexOf(t));
+    lb.classList.add('is-open'); lb.setAttribute('aria-hidden','false'); $('#lbX').focus();
+    if(lenis) lenis.stop();
+  }
+  function closeLb(){
+    lb.classList.remove('is-open'); lb.setAttribute('aria-hidden','true');
+    if(lenis) lenis.start(); if(lastFocus) lastFocus.focus();
+  }
+  tiles.forEach(function(t){ t.addEventListener('click', function(){ openLb(t); }); });
+  $('#lbX').addEventListener('click', closeLb);
+  $('#lbP').addEventListener('click', function(){ show(cur-1); });
+  $('#lbN').addEventListener('click', function(){ show(cur+1); });
+  lb.addEventListener('click', function(e){ if(e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function(e){
+    if(!lb.classList.contains('is-open')) return;
+    if(e.key === 'Escape') closeLb();
+    if(e.key === 'ArrowLeft') show(cur-1);
+    if(e.key === 'ArrowRight') show(cur+1);
+  });
+
+  /* ---- linha lojista: troca de acabamento ---- */
+  $$('.pc').forEach(function(card){
+    var img = $('.pc__img img', card), fname = $('.pc__fname', card), title = $('h3', card);
+    $$('.sw', card).forEach(function(b){
+      b.addEventListener('click', function(){
+        if(b.getAttribute('aria-pressed') === 'true') return;
+        $$('.sw', card).forEach(function(o){ o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+        if(fname) fname.textContent = b.dataset.name;
+        var next = new Image(); next.src = b.dataset.src;
+        img.classList.add('is-swap');
+        var done = function(){ img.src = b.dataset.src; img.alt = title.textContent + ' – ' + b.dataset.name; requestAnimationFrame(function(){ img.classList.remove('is-swap'); }); };
+        setTimeout(function(){ next.complete ? done() : (next.onload = done, next.onerror = done); }, reduce ? 0 : 200);
+      });
+    });
+  });
+
+  /* ---- quote form -> WhatsApp ---- */
+  var form = $('#quote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nome = $('#fName').value.trim(), cidade = $('#fCity').value.trim(), msg = $('#fMsg').value.trim();
+    var prod = (form.querySelector('input[name="prod"]:checked')||{}).value || 'Projeto em inox';
+    if(!nome){ $('#fErr').textContent = 'Digite seu nome para a gente saber com quem está falando.'; $('#fName').focus(); return; }
+    $('#fErr').textContent = '';
+    var txt = 'Olá, Rodinox! Vim pelo site.\n\n' +
+      '*Nome:* ' + nome + '\n' +
+      (cidade ? '*Cidade:* ' + cidade + '\n' : '') +
+      '*Interesse:* ' + prod + '\n' +
+      (msg ? '*Detalhes:* ' + msg : '');
+    var a = $('#waOut');
+    a.href = 'https://wa.me/5547988254572?text=' + encodeURIComponent(txt);
+    a.click();
+  });
+
+
+  /* ---- laboratório do ímã ---- */
+  (function(){
+    var lab = $('#mlab'), bench = $('#bench'), mag = $('#magnet'), field = $('#mField');
+    if(!lab) return;
+    var samples = $$('.sample', bench), meter = $('#mMeter'), read = $('#mRead'), hint = $('#mHint');
+    var fine = window.matchMedia('(pointer:fine)').matches;
+    if(!fine) hint.textContent = 'Toque numa chapa para testar';
+    var INFO = {
+      '304':{m:false,v:4,t:'Sem atração',d:'Inox 304 é austenítico: o ímã não gruda. É o material da Rodinox.'},
+      '430':{m:true,v:82,t:'Grudou',d:'Inox 430 é ferrítico: atrai o ímã e enferruja com mais facilidade.'},
+      'fe':{m:true,v:100,t:'Grudou forte',d:'Ferro comum: atração total. Sem pintura, a ferrugem aparece rápido.'}
+    };
+    // limalhas nas chapas magnéticas
+    samples.forEach(function(s){
+      if(!INFO[s.dataset.k].m) return;
+      var plate = $('.sample__plate', s);
+      for(var i=0;i<14;i++){
+        var f = document.createElement('i'); f.className = 'filing';
+        f.style.left = (8 + Math.random()*80) + '%'; f.style.top = (18 + Math.random()*68) + '%';
+        f.style.setProperty('--r', (Math.random()*180) + 'deg');
+        plate.appendChild(f);
+      }
+    });
+    var W=0,H=0,plateTop=0,geo=[];
+    function measure(){
+      var b = bench.getBoundingClientRect(); W = b.width; H = b.height;
+      geo = samples.map(function(s){ var r = $('.sample__plate', s).getBoundingClientRect(); return {s:s,k:s.dataset.k,x:r.left-b.left,w:r.width,top:r.top-b.top,cx:r.left-b.left+r.width/2}; });
+      plateTop = geo[0] ? geo[0].top : H-120;
+    }
+    measure();
+    var pos = {x:W/2, y:plateTop-70}, ptr = null, tap = null, stuck = null, near = null, lastKey = '', t0 = performance.now(), rot = 0;
+    function park(){ return {x:W/2 + Math.sin((performance.now()-t0)/900)*W*0.18, y:plateTop - 78 + Math.sin((performance.now()-t0)/500)*5}; }
+    function sampleAt(x){ for(var i=0;i<geo.length;i++){ var g=geo[i]; if(x>=g.x-8 && x<=g.x+g.w+8) return g; } return null; }
+    function setRead(key){
+      if(key === lastKey) return; lastKey = key;
+      if(!key){ lab.dataset.state='idle'; meter.style.width='0'; read.innerHTML='<b>Aguardando teste</b>Escolha uma chapa para medir a atração.'; return; }
+      var I = INFO[key]; lab.dataset.state = I.m ? 'stick' : 'pass';
+      meter.style.width = I.v + '%';
+      read.innerHTML = '<b>' + I.t + ' · ' + (key==='fe'?'Ferro':'Inox '+key) + '</b>' + I.d;
+    }
+    function stick(g){
+      if(stuck === g) return;
+      release();
+      stuck = g; g.s.classList.remove('is-drop'); g.s.classList.add('is-stuck');
+      // limalhas apontam para o ímã
+      var plate = $('.sample__plate', g.s), pr = plate.getBoundingClientRect();
+      $$('.filing', plate).forEach(function(f){
+        var fx = f.offsetLeft, fy = f.offsetTop, dx = pr.width/2 - fx, dy = -fy;
+        var a = Math.atan2(dy, dx) * 180/Math.PI;
+        f.style.transform = 'translate(' + dx*0.45 + 'px,' + dy*0.55 + 'px) rotate(' + a + 'deg)';
+      });
+      bench.classList.remove('is-shake'); void bench.offsetWidth; bench.classList.add('is-shake');
+      sparks(g.cx, g.top - 14);
+    }
+    function release(){
+      if(!stuck) return;
+      var s = stuck.s; s.classList.remove('is-stuck'); s.classList.add('is-drop');
+      $$('.filing', s).forEach(function(f){ f.style.transform = ''; });
+      setTimeout(function(){ s.classList.remove('is-drop'); }, 600);
+      stuck = null;
+    }
+    function sparks(x,y){
+      if(reduce) return;
+      for(var i=0;i<8;i++){
+        var p = document.createElement('i'); p.className='spark'; p.style.left = x+'px'; p.style.top = y+'px'; bench.appendChild(p);
+        var a = Math.PI + Math.random()*Math.PI, d = 18 + Math.random()*26;
+        p.animate([{transform:'translate(-50%,-50%) scale(1)',opacity:1},{transform:'translate(calc(-50% + '+Math.cos(a)*d+'px),calc(-50% + '+Math.sin(a)*d+'px)) scale(.2)',opacity:0}],{duration:420+Math.random()*200,easing:'cubic-bezier(.2,.7,.2,1)'}).onfinish = (function(el){return function(){el.remove()}})(p);
+      }
+    }
+    function pass(g){
+      samples.forEach(function(s){ s.classList.remove('is-pass'); });
+      void g.s.offsetWidth; g.s.classList.add('is-pass');
+    }
+    // ponteiro (mouse)
+    var client = null;
+    function syncPtr(){
+      if(!client) return;
+      var b = bench.getBoundingClientRect();
+      if(client.x < b.left || client.x > b.right || client.y < b.top || client.y > b.bottom){ if(ptr) leave(true); return; }
+      ptr = {x:client.x-b.left, y:client.y-b.top};
+    }
+    function leave(keep){ if(!keep) client = null; ptr = null; release(); setRead(''); samples.forEach(function(s){ s.classList.remove('is-pass'); }); near = null; }
+    bench.addEventListener('pointermove', function(e){
+      if(e.pointerType === 'touch') return;
+      client = {x:e.clientX, y:e.clientY}; tap = null; syncPtr();
+    });
+    bench.addEventListener('pointerleave', function(e){ if(e.pointerType !== 'touch') leave(); });
+    // rolar a página com o mouse parado move a bancada sob o cursor
+    window.addEventListener('scroll', syncPtr, {passive:true});
+    window.addEventListener('resize', function(){ measure(); syncPtr(); });
+    // toque / teclado
+    samples.forEach(function(s){
+      s.addEventListener('click', function(e){
+        if(ptr && e.pointerType !== 'touch' && e.detail) return; // mouse já testa ao passar
+        measure(); tap = {g: geo[samples.indexOf(s)], t: performance.now()}; ptr = null;
+      });
+    });
+    function loop(){
+      var now = performance.now(), target, k = 0.16, g = null;
+      if(ptr){
+        g = (ptr.y > plateTop - 46) ? sampleAt(ptr.x) : null;
+        if(g && INFO[g.k].m){ target = {x:g.cx, y:g.top - 12}; k = .3; stick(g); }
+        else { release(); target = {x:Math.max(36,Math.min(W-36,ptr.x)), y:Math.min(ptr.y, plateTop - 2)}; }
+        if(g !== near){ near = g; if(g){ setRead(g.k); if(!INFO[g.k].m) pass(g); } else { setRead(''); samples.forEach(function(s){ s.classList.remove('is-pass'); }); } }
+      } else if(tap){
+        g = tap.g; var el = now - tap.t;
+        if(INFO[g.k].m){ target = {x:g.cx, y:g.top - 12}; if(el > 380){ stick(g); } }
+        else { target = {x:g.cx, y: el < 450 ? g.top - 4 : g.top - 46}; if(el > 380 && near !== g){ release(); near = g; pass(g); } }
+        if(el > 300 && lastKey !== g.k){ if(!INFO[g.k].m) release(); setRead(g.k); }
+        if(el > 3200){ tap = null; release(); near = null; setRead(''); samples.forEach(function(s){ s.classList.remove('is-pass'); }); }
+      } else {
+        target = park();
+      }
+      var dx = target.x - pos.x, dy = target.y - pos.y;
+      if(reduce){ pos.x = target.x; pos.y = target.y; } else { pos.x += dx*k; pos.y += dy*k; }
+      rot += ((stuck ? 0 : Math.max(-18, Math.min(18, dx*0.25))) - rot) * 0.2;
+      mag.style.transform = 'translate(' + (pos.x - 36) + 'px,' + (pos.y - 78) + 'px) rotate(' + rot + 'deg)';
+      // força do campo pela distância até a chapa magnética mais próxima
+      var f = 0;
+      geo.forEach(function(q){ if(!INFO[q.k].m) return; var d = Math.hypot(pos.x - q.cx, pos.y - q.top); f = Math.max(f, 1 - d/170); });
+      field.style.opacity = stuck ? 1 : Math.max(0, f).toFixed(2);
+      requestAnimationFrame(loop);
+    }
+    // só roda quando a bancada está visível
+    var running = false;
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(en){ if(en[0].isIntersecting && !running){ running = true; measure(); pos = {x:W/2,y:plateTop-70}; requestAnimationFrame(loop); } }).observe(bench);
+    } else { running = true; requestAnimationFrame(loop); }
+  })();
+
+  if(!hasG || reduce) return;
+  gsap.registerPlugin(ScrollTrigger);
+
+  /* ---- intro (after preloader) ---- */
+  var D = 1.75;
+  gsap.from('.hero__media img',{scale:1.25,duration:2.6,ease:'expo.out',delay:D-.4});
+  gsap.from('.h1 .ln>span',{yPercent:110,rotate:3,duration:1.3,ease:'expo.out',stagger:.09,delay:D});
+  gsap.from('.h-in',{y:30,opacity:0,duration:1.1,ease:'expo.out',stagger:.1,delay:D+.35});
+  gsap.from('.nav__in > *',{y:-20,opacity:0,duration:1,ease:'expo.out',stagger:.06,delay:D+.2});
+
+  /* hero parallax out */
+  gsap.to('.hero__media img',{yPercent:12,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('.hero__in',{y:-80,opacity:.2,ease:'none',scrollTrigger:{trigger:'#hero',start:'40% top',end:'bottom top',scrub:true}});
+
+  /* ---- marquee reacting to scroll velocity ---- */
+  var track = $('#marquee'), half = 0, x = 0, speed = 1, dir = 1;
+  function measure(){ half = track.children[0].offsetWidth + 48; }
+  measure(); window.addEventListener('resize', measure);
+  ScrollTrigger.create({onUpdate:function(s){ dir = s.direction; speed = 1 + Math.min(Math.abs(s.getVelocity())/400, 8); }});
+  gsap.ticker.add(function(){
+    x -= .6 * speed * dir; speed += (1 - speed) * .05;
+    if(x <= -half) x += half; if(x > 0) x -= half;
+    track.style.transform = 'translate3d(' + x + 'px,0,0)';
+  });
+
+  /* ---- manifesto word scrub ---- */
+  var man = $('#manifesto');
+  (function split(node){
+    Array.prototype.slice.call(node.childNodes).forEach(function(n){
+      if(n.nodeType === 3){
+        var frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(function(w){
+          if(!w) return;
+          if(/^\s+$/.test(w)){ frag.appendChild(document.createTextNode(w)); return; }
+          var s = document.createElement('span'); s.className = 'w'; s.textContent = w; frag.appendChild(s);
+        });
+        node.replaceChild(frag, n);
+      } else if(n.nodeType === 1){ split(n); }
+    });
+  })(man);
+  gsap.fromTo($$('.w', man),{opacity:.14},{opacity:1,stagger:.06,ease:'none',scrollTrigger:{trigger:man,start:'top 80%',end:'bottom 45%',scrub:true}});
+
+  /* ---- section heads reveal ---- */
+  $$('.h2, .eyebrow, .lead').forEach(function(el){
+    if(el.closest('.hero')) return;
+    gsap.from(el,{y:40,opacity:0,duration:1.1,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 88%'}});
+  });
+
+  var mm = gsap.matchMedia();
+
+  /* ---- horizontal product scroll (desktop) ---- */
+  mm.add('(min-width: 900px)', function(){
+    var tr = $('#linesTrack');
+    var dist = function(){ return Math.max(0, tr.scrollWidth - window.innerWidth); };
+    var tw = gsap.to(tr,{x:function(){return -dist()},ease:'none',scrollTrigger:{
+      trigger:'#linesPin',start:'center center',end:function(){return '+=' + dist()},pin:true,scrub:1,invalidateOnRefresh:true,anticipatePin:1,
+      onUpdate:function(s){ gsap.set('#linesBar',{scaleX:s.progress}); }
+    }});
+    $$('.card').forEach(function(c){
+      var img = $('.card__img img', c);
+      if(img) gsap.fromTo(img,{xPercent:-6},{xPercent:6,ease:'none',scrollTrigger:{trigger:c,containerAnimation:tw,start:'left right',end:'right left',scrub:true}});
+    });
+    return function(){ gsap.set(tr,{x:0}); };
+  });
+  mm.add('(max-width: 899px)', function(){
+    $$('.card').forEach(function(c){
+      gsap.from(c,{y:60,opacity:0,duration:1.1,ease:'expo.out',scrollTrigger:{trigger:c,start:'top 88%'}});
+    });
+  });
+
+  ScrollTrigger.batch('.pc',{start:'top 92%',once:true,onEnter:function(b){ gsap.fromTo(b,{y:50,opacity:0},{y:0,opacity:1,duration:1,ease:'expo.out',stagger:.07,clearProps:'transform,opacity'}); }});
+
+  /* ---- detail: clip reveal + parallax ---- */
+  $$('.detail .ph').forEach(function(f,i){
+    gsap.fromTo(f,{clipPath:'inset(18% 10% 18% 10% round 4px)'},{clipPath:'inset(0% 0% 0% 0% round 4px)',ease:'none',scrollTrigger:{trigger:f,start:'top 95%',end:'top 40%',scrub:true}});
+    var img = $('img', f);
+    gsap.fromTo(img,{yPercent:-8},{yPercent:8,ease:'none',scrollTrigger:{trigger:f,start:'top bottom',end:'bottom top',scrub:true}});
+  });
+  gsap.fromTo('.detail__big',{xPercent:20},{xPercent:-20,ease:'none',scrollTrigger:{trigger:'.detail',start:'top bottom',end:'bottom top',scrub:true}});
+
+  /* ---- 304 ---- */
+  gsap.from('.el',{y:40,opacity:0,rotate:-4,duration:1,ease:'back.out(1.6)',stagger:.12,scrollTrigger:{trigger:'.steel__chem',start:'top 85%'}});
+  gsap.from('.cmp tbody tr',{x:-30,opacity:0,duration:.8,ease:'expo.out',stagger:.08,scrollTrigger:{trigger:'.cmp',start:'top 82%'}});
+  gsap.from('.mlab',{y:30,opacity:0,duration:1,ease:'expo.out',scrollTrigger:{trigger:'.mlab',start:'top 90%'}});
+  gsap.fromTo('.steel',{backgroundPosition:'0% 0%, 0 0, 0 0'},{backgroundPosition:'100% 0%, 0 0, 0 0',ease:'none',scrollTrigger:{trigger:'.steel',start:'top bottom',end:'bottom top',scrub:true}});
+
+  /* ---- process line ---- */
+  gsap.fromTo('#proc',{'--p':0},{'--p':1,ease:'none',scrollTrigger:{trigger:'#proc',start:'top 75%',end:'bottom 60%',scrub:true}});
+  $$('#proc li').forEach(function(li,i){
+    gsap.from(li,{y:40,opacity:0,duration:1,ease:'expo.out',scrollTrigger:{trigger:li,start:'top 88%'}});
+    ScrollTrigger.create({trigger:li,start:'top 70%',onEnter:function(){ gsap.to($('.proc__n',li),{backgroundColor:'#b0161c',borderColor:'#b0161c',color:'#fff',duration:.4}); }});
+  });
+
+  /* ---- gallery reveal ---- */
+  ScrollTrigger.batch('.tile',{start:'top 95%',once:true,onEnter:function(b){ gsap.fromTo(b,{y:50,opacity:0},{y:0,opacity:1,duration:1,ease:'expo.out',stagger:.08,clearProps:'transform,opacity'}); }});
+  $$('img[loading="lazy"]').forEach(function(im){ if(!im.complete) im.addEventListener('load', function(){ ScrollTrigger.refresh(); }, {once:true}); });
+
+  /* ---- factory parallax ---- */
+  gsap.fromTo('#factoryImg',{yPercent:-6,scale:1.1},{yPercent:6,scale:1,ease:'none',scrollTrigger:{trigger:'#fabrica',start:'top bottom',end:'bottom top',scrub:true}});
+  gsap.from('.rating',{y:50,opacity:0,duration:1.1,ease:'expo.out',scrollTrigger:{trigger:'.rating',start:'top 90%'}});
+
+  /* ---- contact ---- */
+  gsap.from('.contact__big',{y:60,opacity:0,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:'.contact__big',start:'top 88%'}});
+  gsap.from('.info li',{y:20,opacity:0,duration:.8,ease:'expo.out',stagger:.07,scrollTrigger:{trigger:'.info',start:'top 90%'}});
+  gsap.from('.form',{y:60,opacity:0,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:'.form',start:'top 90%'}});
+
+  /* ---- magnetic buttons ---- */
+  if(window.matchMedia('(pointer:fine)').matches){
+    $$('.btn, .wa').forEach(function(b){
+      b.addEventListener('pointermove', function(e){
+        var r = b.getBoundingClientRect();
+        gsap.to(b,{x:(e.clientX - r.left - r.width/2)*.18,y:(e.clientY - r.top - r.height/2)*.28,duration:.4,ease:'power3.out'});
+      });
+      b.addEventListener('pointerleave', function(){ gsap.to(b,{x:0,y:0,duration:.7,ease:'elastic.out(1,.4)'}); });
+    });
+  }
+
+  window.addEventListener('load', function(){ ScrollTrigger.refresh(); });
+})();
+</script>
+</body>
+</html>
